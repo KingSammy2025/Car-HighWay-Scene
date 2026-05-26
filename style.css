@@ -1,0 +1,18 @@
+body {
+  text-align: center;
+}
+#road-picture {
+  display: none;
+}
+#cloud-image {
+  display: none;
+}
+#birds-image {
+  display: none;
+}
+#trees {
+  display: none;
+}
+#race-car {
+  display: none;
+}

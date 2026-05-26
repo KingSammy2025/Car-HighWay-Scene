@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Own Animated Scene</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      canvas {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Car Highway Scene!!!</h1>
+    <p>
+      Note : If a collision has occured, the collision sound will play and the
+      collided cars will reset in a random x and y page within the highway lanes
+    </p>
+    <p>
+      Note : For the collision sound to play, the user has to left click on the
+      website page first
+    </p>
+
+    <p>Press W to Reload page</p>
+    <p>Press D to Increase Car speed by 0.1</p>
+    <p>Press A to Decrease Car speed by 0.1</p>
+
+    <img id="cloud-image" src="images/cloud.png" alt="Cloud image" />
+    <img id="race-car" src="images/Race car image.png" alt="Race car image" />
+    <img id="birds-image" src="images/Birds image.png" alt="Birds image" />
+    <img id="road-picture" src="images/Road Picture.png" alt="Road Picture" />
+    <img id="trees" src="images/Trees.png" alt="Trees" />
+    <script defer src="script.js"></script>
+    <canvas id="myScene"></canvas>
+  </body>
+</html>
